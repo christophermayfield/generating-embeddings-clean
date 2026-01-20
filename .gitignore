@@ -1,0 +1,45 @@
+ Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+*.egg-info/
+dist/
+build/
+*.egg
+# Jupyter Notebook
+.ipynb_checkpoints
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+# Logs
+logs/
+*.log
+# Local development
+*.sqlite3
+*.db
+# API keys and secrets
+*_key
+*_secret
+*_token
+*_password
+*_credential
+
+# arxiv
+arxiv_papers_vector_db_format.json
+arxiv_papers.jsonarxiv_papers_with_embeddings.csv

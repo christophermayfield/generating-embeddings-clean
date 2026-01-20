@@ -1,0 +1,9 @@
+# Developed with: Python 3.12.12
+# sentence-transformers==5.1.2
+# scikit-learn==1.6.1
+# matplotlib==3.10.0
+# numpy==2.0.2
+# arxiv==2.2.0
+# pandas==2.2.2
+# cohere==5.20.0
+# python-dotenv==1.1.1
